@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luoming Liang — Creative Developer</title>
+<meta name="description" content="Luoming Liang's interactive 3D, games and experiments with tools for video creators. Based in Hangzhou.">
+<meta name="theme-color" content="#060b15"><meta property="og:image" content="https://codyhongg.github.io/media/night.webp">
+<link rel="icon" href="media/avatar.webp"><link rel="preload" href="media/space.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header id="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="wrap"><a class="brand" href="#home"><img src="media/avatar.webp" alt="">CodyHongg</a>
+<div id="links"><a href="#work" data-cn="作品">Work</a><a href="#lab" data-cn="实验室">Lab</a><a href="#about" data-cn="关于">About</a><a href="#contact" data-cn="联系">Contact</a></div>
+<button id="lang">中文</button><a class="git" href="https://github.com/CodyHongg">GitHub ↗</a></nav>
+<div class="wrap intro">
+<div class="eyebrow"><i></i><span data-cn="中国杭州">Hangzhou, CN</span> &nbsp; / &nbsp; <time></time></div>
+<h1>Luoming<br>Liang<span>.</span></h1>
+<p data-cn="我用代码做游戏、构建互动 3D 场景，也为视频创作者设计工具。">I build games, interactive 3D worlds and tools for video creators.</p>
+<div class="actions"><a class="cta" href="#work"><span data-cn="探索作品">Explore work</span> ↓</a><a class="play" href="/KEXIN/?lang=en" data-cn="试玩《刻·心》 ↗">Play KEXIN ↗</a></div>
+</div>
+<div class="wrap foot"><small>01 — 04 &nbsp; / &nbsp; PORTFOLIO</small><button id="motion"></button></div>
+</header>
+<main class="wrap">
+<section id="work">
+<div class="tag">01 / WORK</div>
+<h2 data-cn="精选作品">Selected work</h2>
+<div class="feature"><a class="shot play" href="/KEXIN/?lang=en"><img src="media/craft.webp" alt="KEXIN · 刻心"><b>▶</b></a>
+<div><div class="tag">WEBGL &nbsp; / &nbsp; THREE.JS</div><h3>KEXIN <em>刻·心</em></h3>
+<p data-cn="在一间雨声轻响的工坊里，沿着云纹落刀，敲印、染色，给成品起个名字。刻偏的一笔，也可以变成一片叶子。">Trace a cloud in wet leather, stamp a border and work colour into the grain. Even a stray cut can become a leaf.</p>
+<div class="actions"><a class="cta play" href="/KEXIN/?lang=en" data-cn="在线试玩 ↗">Play now ↗</a><a href="https://github.com/CodyHongg/KEXIN" data-cn="查看源码 ↗">Source ↗</a></div>
+</div></div>
+<div class="viewer">
+<div><div class="tag">3D / OBJECT STUDY</div><h3 data-cn="工坊里的物件">Inside the workshop</h3>
+<p data-cn="拖动旋转游戏中的模型，观察木槌、刻刀和灯笼的细节。">Drag to rotate the original game models. Look closely at the mallet, swivel knife and lantern.</p>
+<div class="switch" id="objects"><button data-id="lantern" data-cn="灯笼" aria-pressed="true">Lantern</button><button data-id="mallet" data-cn="木槌">Mallet</button><button data-id="knife" data-cn="刻刀">Knife</button></div></div>
+<div id="stage"><canvas id="model" tabindex="0" aria-label="3D model · Rotate with arrow keys"></canvas><span id="loading">…</span><span class="orbit">↔ &nbsp; 360°</span></div>
+</div></section>
+<section id="lab"><div class="tag">02 / LAB</div><h2 data-cn="创作实验室">Creator lab</h2>
+<div class="experiment">
+<div><div class="tag" data-cn="交互原型 / 本地运行">INTERACTIVE PROTOTYPE</div><h3>CaptionFit</h3>
+<p data-cn="改写字幕或切换画幅，看看字号和断行如何变化。这个浏览器原型按实际字宽排版，内容只留在你的设备上。">Change the words or frame shape and watch the subtitles reflow. This browser prototype measures each line locally on your device.</p>
+<label for="caption" data-cn="输入字幕">Try a caption</label><textarea id="caption" maxlength="100" rows="3" dir="auto"></textarea>
+<div class="switch" id="ratios"><button aria-pressed="true">9:16</button><button>1:1</button><button>16:9</button></div></div>
+<div class="preview"><div id="frame"><div id="sub"></div></div></div></div>
+<div class="notes"><article><div class="tag">AI / VIDEO</div><h3>Penguin Studio</h3><p data-cn="我在探索如何把选题、脚本和粗剪连起来。先用 AI 把故事拆成镜头，再由创作者对照素材调整节奏。">An AI video workflow that breaks a story into shots, then lets an editor match the script to footage and shape a rough cut.</p></article>
+<article><div class="tag">PRODUCT / PROTOTYPE</div><h3>Matrix V2</h3><p data-cn="为多账号内容团队设计的排期原型。编辑、发布人员和需求方分别看到自己需要处理的任务。">A scheduling prototype for social teams. Editors, publishers and requesters each see the handoffs they need to act on.</p></article></div>
+</section>
+<section id="about"><img src="media/avatar.webp" alt="CodyHongg" loading="lazy"><div><div class="tag">03 / ABOUT</div><h2 data-cn="你好，我是梁洛铭。">Hi, I'm Luoming.</h2>
+<p data-cn="我在浙江传媒学院学习，生活在杭州。我喜欢研究那些容易被忽略的细节，比如刻刀能不能跟上指尖，或是一句字幕该在哪里换行。">I’m a media student at Communication University of Zhejiang in Hangzhou. I like working on small details, from how a knife follows a fingertip to where a subtitle breaks.</p>
+<small>JavaScript · Python · Three.js · WebGL · FFmpeg</small></div></section>
+<section id="contact"><div class="tag">04 / CONTACT</div><h2 data-cn="一起做点什么？">Have an idea?</h2>
+<p data-cn="欢迎在 GitHub 交流游戏、创作工具和合作想法。留言会公开显示。">Share a project idea or feedback on GitHub. Messages posted there are public.</p>
+<div class="actions"><a href="https://github.com/CodyHongg/CodyHongg.github.io/issues/new" class="cta" data-cn="公开留言 ↗">Start a conversation ↗</a><a href="https://github.com/CodyHongg">GitHub ↗</a></div></section>
+<footer>© Luoming Liang · CodyHongg <a href="#home" data-cn="返回顶部 ↑">Back to top ↑</a></footer>
+</main></body></html>
