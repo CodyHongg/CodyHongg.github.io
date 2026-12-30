@@ -96,3 +96,7 @@ footer{font-size:12px}
 @media(max-width:700px){
  header:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(transparent calc(94vw + 10px),#060b15 calc(100vw + 64px))}
 }
+#codymotion{margin-top:clamp(36px,6vw,78px);padding-top:clamp(36px,6vw,78px);scroll-margin-top:12px}
+#codymotion img{height:auto;border:1px solid var(--line)}
+#codymotion .duration{font-size:14px;margin-top:16px}
+#codymotion .shot:hover img{border-color:var(--cyan)}
